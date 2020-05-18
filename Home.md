@@ -5,7 +5,7 @@
 5. Hemos empezado con una **estructura** sin valores para tras la _apertura_ y _lectura_ del fichero, almacenando así su contenido dicha **estructura**. Muestra a continuación el catalogo de existencias de cada producto, dependiendo de la elección que tiene cada producto tiene unas existencias u otras. Abre un **fichero** de _escritura_ para guardar los valores seleccionados por el usuario y si ha finalizado la compra _su ticket se guarda donde ha inicializado el **programa**_ para acceder a el y ver si esta todo correcto. Y finaliza el **programa**.
 6. En nuestro programa se ha utilizado **dos ficheros** uno de _lectura_ y otro de _escritura_. El de lectura consiste en la implementación de datos externos en el programa a base de las existencias de cada complemento del producto inicial y su precio. El segundo fichero se encarga de almacenar los valores que ha escogido el usuario y el precio final.
 
-2)Adjuntamos las imágenes del programa y sus procesos:
+2. Adjuntamos las imágenes del programa y sus procesos:
 ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Esctuctura.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Almacenaje%20de%20datos%20fichero.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Menu%20del%20catalogo.png)
