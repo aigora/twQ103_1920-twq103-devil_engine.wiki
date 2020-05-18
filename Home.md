@@ -1,7 +1,7 @@
 ### Devil Engine
 
 1. Nuestro **programa** consiste en el que el usuario, mediante el cual, pueda seleccionar un producto y unos contenidos extras a elección propia.
-2. Nuestro programa cuenta con la utilización de:
+2. Nuestro **programa** cuenta con la utilización de:
 - **Vectores de estructuras**: 
 
 * ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Esctuctura.png) 
