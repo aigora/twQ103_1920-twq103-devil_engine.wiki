@@ -5,23 +5,23 @@
 - **Vectores de estructuras**: 
 
 * ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Esctuctura.png) 
-* Aquí es donde se va almacenando los valores leídos en el fichero. 
+* _Aquí es donde se va almacenando los valores leídos en el fichero._ 
 
 - **Ficheros de almacenamiento de datos**:
 
 * ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Almacenaje_de_datos_fichero.png) 
-* Se va guardando progresivamente los datos obtenidos en el fichero.
+* _Se va guardando progresivamente los datos obtenidos en el fichero._
 
 - **Bucles para leer datos**: 
 
 * ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Menu_del_catalogo.png)
-* Aquí va mostrando los datos obtenidos en el vector de estructuras simulando un menú.
+* _Aquí va mostrando los datos obtenidos en el vector de estructuras simulando un menú._
 
 - **switch para las elecciones propuestas (un ejemplo)**:
 
 * ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Eleccion_de_un_producto_1.png)
 * ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Eleccion_de_un_producto_2.png)
-* En las imágenes muestra un ejemplo de una opción escogida por el usuario. 
+* _En las imágenes muestra un ejemplo de una opción escogida por el usuario._ 
 
 3. El programa se inicia con un **banner** y un catalogo de existencias que posee la empresa, el usuario elige la elección que más le satisfaga, y si terminó con éxito su compra, el programa le entregará un **fichero** con su lista de compra realizada y su precio a pagar.
 4. Se ha utilizado para su desarrollo una creación de un **fichero** con las existencias de cada producto, un **vector de estructuras** y **bucles** para la _lectura_ y _almacenamiento_ de los productos que existen en la empresa, un **bucle** que muestra el catalogo para que el usuario vea nuestras existencias y elija la que más le conviene, un **switch case** dependiendo de la elección del producto que ha escogido el usuario, un **bucle** para que añada a su cesta de la compra sus productos, y la creación de un **fichero** con el ticket de compra realizada en el programa y su precio total a pagar. 
@@ -31,6 +31,3 @@
 
 
 
-
-![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Eleccion_de_un_producto_1.png)
-![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Eleccion_de_un_producto_2.png)
