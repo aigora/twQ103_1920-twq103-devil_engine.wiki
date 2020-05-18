@@ -4,7 +4,7 @@
 2. Nuestro programa cuenta con la utilización de:
 - vectores de estructuras 
 * ![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Esctuctura.png) 
-Aquí es donde se va almacenando los valores leídos en el fichero. 
+* Aquí es donde se va almacenando los valores leídos en el fichero. 
 - ficheros de almacenamiento de datos. 
 - bucles para leer datos. 
 - switch's para las elecciones propuestas.
