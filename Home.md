@@ -6,8 +6,8 @@
 6. En nuestro programa se ha utilizado **dos ficheros** uno de _lectura_ y otro de _escritura_. El de lectura consiste en la implementación de datos externos en el programa a base de las existencias de cada complemento del producto inicial y su precio. El segundo fichero se encarga de almacenar los valores que ha escogido el usuario y el precio final.
 
 2. Adjuntamos las imágenes del programa y sus procesos (apartado 2):
-![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Esctuctura.jpg)
-![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Almacenaje%20de%20datos%20fichero.jpg)
-![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Menu%20del%20catalogo.jpg)
-![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Eleccion%20de%20un%20producto%201.jpg)
-![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/tree/master/images/Eleccion%20de%20un%20producto%202.jpg)
+![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Esctuctura.png)
+![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Almacenaje_de_datos_fichero.png)
+![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Menu_del_catalogo.png)
+![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Eleccion_de_un_producto_1.png)
+![](https://github.com/aigora/twQ103_1920-twq103-devil_engine/blob/master/images/Eleccion_de_un_producto_2.png)
